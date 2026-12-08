@@ -1,6 +1,6 @@
 # HANDOFF
 
-本文件用于新会话无历史聊天记录时继续项目。请先阅读本文件，再读取 `project-state.yaml`、`contracts/traceability-index.md` 和对应阶段文档。
+本文件用于新会话无历史聊天记录时继续项目。快速总览和打包清单见 `PROJECT_CONTEXT_FOR_NEW_CHAT.md`；详细历史与实现交接继续阅读本文件。然后读取 `project-state.yaml`、`contracts/traceability-index.md` 和对应阶段文档。
 
 ## 1. 项目目标
 
